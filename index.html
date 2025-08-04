@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElderEase – Your Smart Care Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>👋 नमस्ते! Welcome to ElderEase</h1>
+    <button onclick="startVoice()">🎤 Speak</button>
+    <p id="spokenText"></p>
+    <p id="responseText"></p>
+
+    <hr/>
+
+    <h2>⏰ Set Reminder</h2>
+    <input type="time" id="reminderTime">
+    <input type="text" id="reminderMsg" placeholder="Reminder (e.g., Take medicine)">
+    <button onclick="setReminder()">Set Reminder</button>
+    <ul id="reminderList"></ul>
+
+    <hr/>
+
+    <h2>🧠 Memory Game</h2>
+    <div id="gameStats">Level: <span id="level">1</span> | Score: <span id="score">0</span></div>
+    <div class="game-board" id="gameBoard"></div>
+    <button onclick="startGame()">Restart Game</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
